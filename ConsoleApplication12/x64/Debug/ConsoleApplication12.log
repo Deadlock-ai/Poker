@@ -1,0 +1,9 @@
+﻿  ConsoleApplication12.cpp
+D:\!Зачет ооп\Покер\ConsoleApplication12\Deck.h(92,19): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  (компиляция исходного файла "ConsoleApplication12.cpp")
+  
+D:\!Зачет ооп\Покер\ConsoleApplication12\ConsoleApplication12.cpp(14,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\!Зачет ооп\Покер\ConsoleApplication12\ConsoleApplication12.cpp(94,19): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\!Зачет ооп\Покер\ConsoleApplication12\ConsoleApplication12.cpp(162,19): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\!Зачет ооп\Покер\ConsoleApplication12\Game.h(187,1): warning C4715: Game::compareHands: значение возвращается не при всех путях выполнения
+  ConsoleApplication12.vcxproj -> D:\!Зачет ооп\Покер\x64\Debug\ConsoleApplication12.exe
